@@ -182,11 +182,12 @@ def dutch_menu(src):
             raise RuntimeError(f"Missing expected UI string: {old}")
         # Restrict to display strings; do not rename QObject identifiers.
         if old in ("yes", "no"):
-            qml = qml.replace('(' + literal, '(' + '"' + new + '"')
-            qml = qml.replace('? ' + literal, '? "' + new + '"')
-            qml = qml.replace(': ' + literal, ': "' + new + '"')
+            # The same literals are also stable QObject identifiers.
+            continue
         else:
             qml = qml.replace(literal, '"' + new + '"')
+    assert '(yes ? "yes" : "no")' in qml
+    qml = qml.replace('(yes ? "yes" : "no")', '(yes ? "ja" : "nee")')
 
     def once(old, new):
         nonlocal qml

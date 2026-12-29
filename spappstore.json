@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "DriveView Maps IHU 3.0 beta",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x4F49D133",
+      "name": "DriveView Maps",
+      "version": "0.1.0-beta",
+      "versionCode": 1,
+      "summary": "Experimental IHU 3.0 full CarPlay plus the real iPhone navigation picture in the DIM. Based on mazzarin's Stormbreaker 0.1.8. Parked tests only; this rebrand is not tested on a vehicle. Source: sources/DriveViewMaps-0.1.0-beta.zip",
+      "author": "mikeyboy286 / mazzarin (upstream)",
+      "url": "packages/0x4F49D133-0.1.0-beta.zip",
+      "size": 758134,
+      "sha256": "3ecd765c835df888caa6ce6747bc4ca388bb1c936b679feb0d2d4ee2838bd7bc",
+      "ihu": [
+        "3.0"
+      ]
+    }
+  ]
+}
